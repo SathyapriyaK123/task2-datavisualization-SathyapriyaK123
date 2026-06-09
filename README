@@ -1,0 +1,26 @@
+# Data Visualization using Iris Dataset
+
+## Problem Statement
+Visualize patterns and differences across three Iris flower species 
+using various chart types.
+
+## Dataset
+Iris Dataset — built into sklearn (150 samples, 4 features, 3 species)
+
+## Approach
+- Loaded Iris dataset using sklearn
+- Created 4 visualizations to compare features across species
+
+## Visualizations
+- **Bar Chart** — Average features per species
+- **Histogram** — Distribution of each feature
+- **Scatter Plot** — Sepal length vs Petal length by species
+- **Pairplot** — All feature combinations across species
+
+## Key Insights
+- Setosa is clearly separable from other species
+- Petal length and width are the strongest distinguishing features
+- Virginica has the largest overall measurements
+
+## Libraries Used
+pandas, matplotlib, seaborn, scikit-learn
